@@ -1,0 +1,14 @@
+# Специфичные папки Visual Studio
+.vs/
+out/
+x64/
+Debug/
+Release/
+*.user
+
+# Скомпилированные файлы
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
