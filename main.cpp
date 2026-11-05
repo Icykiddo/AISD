@@ -138,7 +138,7 @@ Broken<T> operator+ (const Point<T>& top, const Broken<T>& broken)
 
 int main()
 {
-	/*int N = 0;
+	int N = 0;
 	std::cout << "Enter the number of vertices N: " << std::endl;
 	std::cin >> N;
 	try
@@ -173,6 +173,6 @@ int main()
 	{
 		std::cout << "Invalid input: " << e.what() << std::endl;
 		return 1;
-	}*/
+	}
 	return 0;
 }
