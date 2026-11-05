@@ -66,7 +66,7 @@ public:
 		}
 		return data[index];
 	}
-	/*Broken<T> operator+ (const Broken<T>& coordinates) const
+	Broken<T> operator+ (const Broken<T>& coordinates) const
 	{
 		Broken<T> result(this->size + coordinates.size);
 		for (size_t i = 0; i < this->size; i++)
@@ -88,7 +88,7 @@ public:
 		}
 		result.data[this->size] = vertex;
 		return result;
- 	}*/
+ 	}
 	Broken<T>& operator= (const Broken<T>& old)
 	{
 		if (this == &old)
@@ -104,7 +104,7 @@ public:
 		}
 		return *this;
  	}
-	/*double getLength() const
+	double getLength() const
 	{
 		double total = 0.0;
 		for (size_t i = 0; i < size - 1; i++)
@@ -122,9 +122,9 @@ public:
 	~Broken()
 	{
 		delete[] data;
-	}*/
+	}
  };
-/*template <typename T>
+template <typename T>
 Broken<T> operator+ (const Point<T>& top, const Broken<T>& broken)
 {
 	Broken<T> result(1 + broken.getSize());
@@ -134,7 +134,7 @@ Broken<T> operator+ (const Point<T>& top, const Broken<T>& broken)
 		result[i + 1] = broken[i];
 	}
 	return result;
-}*/
+}
 
 int main()
 {
